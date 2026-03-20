@@ -1,0 +1,109 @@
+version: 2
+
+sources:
+  - name: SC_REGULATORY_IM_SUMMARY1
+    tables:
+      - name: REGULATORY_IM_SUMMARY
+  - name: SC_REGULATORY_IM_SUMMARY2
+    tables:
+      - name: REGULATORY_IM_SUMMARY
+  - name: SC_REGULATORY_CASHFLOW_SUMMARY11
+    tables:
+      - name: REGULATORY_CASHFLOW_SUMMARY
+  - name: SC_REGULATORY_CASHFLOW_SUMMARY1
+    tables:
+      - name: REGULATORY_CASHFLOW_SUMMARY
+
+models:
+  - name: SC_STG_SCM_LEVEL_OUTPUT_39_19_IM
+    description: "Final target model"
+    columns:
+      - name: BUSINESS_DATE
+        description: "BUSINESS_DATE"
+      - name: DCO_IDENTIFIER
+        description: "DCO_IDENTIFIER"
+      - name: LEI
+        description: "LEI"
+      - name: CICI
+        description: "CICI"
+      - name: FUND_SEG_TYPE
+        description: "FUND_SEG_TYPE"
+      - name: MNEMONIC
+        description: "MNEMONIC"
+      - name: ACCOUNT_TYPE
+        description: "ACCOUNT_TYPE"
+      - name: CURRENCY
+        description: "CURRENCY"
+      - name: CLRNG_PTCPNT_ID
+        description: "CLRNG_PTCPNT_ID"
+      - name: IRS_TOT_MRGN_REQ
+        description: "IRS_TOT_MRGN_REQ"
+      - name: IRS_COLL_ON_DPST
+        description: "IRS_COLL_ON_DPST"
+      - name: IRS_OUTST_MRGN_CALLS
+        description: "IRS_OUTST_MRGN_CALLS"
+      - name: IRS_INIT_MRGN
+        description: "IRS_INIT_MRGN"
+      - name: IRS_ADDTNL_MRGN
+        description: "IRS_ADDTNL_MRGN"
+      - name: MD_AS_OF_DATE
+        description: "MD_AS_OF_DATE"
+      - name: MD_REGION
+        description: "MD_REGION"
+      - name: MD_WORKFLOW_RUN_ID
+        description: "MD_WORKFLOW_RUN_ID"
+      - name: MD_LAST_DML_DATE
+        description: "MD_LAST_DML_DATE"
+      - name: CLIENT_SHORT_NAME
+        description: "CLIENT_SHORT_NAME"
+      - name: PORTFOLIO_MARGIN_FLAG
+        description: "PORTFOLIO_MARGIN_FLAG"
+      - name: DIVERSITY_MARGIN
+        description: "DIVERSITY_MARGIN"
+      - name: MODEL_UNC_MARGIN
+        description: "MODEL_UNC_MARGIN"
+  - name: SC_STG_SCM_LEVEL_OUTPUT_39_19_VM
+    description: "Final target model"
+    columns:
+      - name: DCO_IDENTIFIER
+        description: "DCO_IDENTIFIER"
+      - name: MNEMONIC
+        description: "MNEMONIC"
+      - name: CLRNG_PTCPNT_ID
+        description: "CLRNG_PTCPNT_ID"
+      - name: ACCOUNT_TYPE
+        description: "ACCOUNT_TYPE"
+      - name: IRS_CURRENCY
+        description: "IRS_CURRENCY"
+      - name: IRS_NPV
+        description: "IRS_NPV"
+      - name: IRS_NPV_PREV
+        description: "IRS_NPV_PREV"
+      - name: IRS_VARTN_MRGN
+        description: "IRS_VARTN_MRGN"
+      - name: IRS_NET_CF
+        description: "IRS_NET_CF"
+      - name: IRS_OTHR_PYMNT_PV
+        description: "IRS_OTHR_PYMNT_PV"
+      - name: IRS_PAI
+        description: "IRS_PAI"
+      - name: IRS_OTHER_PAYMENTS
+        description: "IRS_OTHER_PAYMENTS"
+      - name: IRS_NET_CPN_PAYMENT
+        description: "IRS_NET_CPN_PAYMENT"
+      - name: IRS_NET_ACCRD_COUPON
+        description: "IRS_NET_ACCRD_COUPON"
+      - name: MD_AS_OF_DATE
+        description: "MD_AS_OF_DATE"
+      - name: MD_REGION
+        description: "MD_REGION"
+      - name: MD_WORKFLOW_RUN_ID
+        description: "MD_WORKFLOW_RUN_ID"
+      - name: MD_LAST_DML_DATE
+        description: "MD_LAST_DML_DATE"
+      - name: IRS_NET_COUPON_PAY_AMT
+        description: "IRS_NET_COUPON_PAY_AMT"
+      - name: PORTFOLIO_MARGIN_FLAG
+        description: "PORTFOLIO_MARGIN_FLAG"
+      - name: IRS_XM_PNL_AMT
+        description: "IRS_XM_PNL_AMT"
